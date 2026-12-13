@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer"><title>TwinClick · 同一个按钮，两种结果</title>
+<style>
+*{box-sizing:border-box}body{margin:0;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--bg:#111317;--bd:#383d46;--lo:#a9b1bf;--fg:#f4f5f8;--green:#a5f6b8;--red:#ffaf93;--purple:#c4b1ff;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',Arial,sans-serif;font-variant-numeric:tabular-nums}header,main,footer{width:min(1360px,94%);margin:auto}a{color:var(--purple);text-underline-offset:4px}button,select{color:inherit;background:#24272e;cursor:pointer;border:1px solid #454b56;border-radius:8px;font:inherit;line-height:1.35;min-height:39px;padding:8px 13px}button:hover,select:hover{border-color:var(--purple);background:#383343}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--purple);outline-offset:3px}select{color-scheme:dark;max-width:100%}button.primary{background:var(--purple);color:#171528;border-color:transparent;font-weight:660;display:inline-flex;align-items:center;justify-content:center;gap:8px}button.primary:hover{background:#dbd0fc}.row,header,footer,.brand,.seq,.banner{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.apart,header,footer,.banner{justify-content:space-between}header{border-bottom:1px solid var(--bd);padding:17px 0}header button{font-size:13px}.brand{font-weight:680;letter-spacing:-.05em;font-size:23px}.brand svg{height:33px;width:33px}.tag{font:11px/1.4 var(--mono);color:var(--lo);letter-spacing:.07em;text-transform:uppercase}p{margin:0;color:var(--lo)}.case{color:var(--purple)}.banner{gap:24px;margin:31px 0 22px}.banner>div:first-child{flex:1;min-width:min(390px,100%)}h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.2}h1{font-size:clamp(30px,3vw,50px);margin:9px 0 12px;letter-spacing:-.04em}h2{font-size:22px}.banner p{font-size:14px;max-width:770px}.totals{display:flex;align-items:stretch;gap:22px;font-size:12px;color:var(--lo)}.totals div{min-width:81px}.totals b{display:block;font:540 39px/1.3 var(--mono);letter-spacing:-.065em;color:var(--fg);white-space:nowrap}.totals small{font-size:20px;color:var(--lo)}.totals div+div{border-left:1px solid var(--bd);padding-left:25px}.totals div:last-child b{color:var(--green)}.presets{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}.presets button{font-size:13px;border-radius:6px;min-height:34px}.presets button[aria-pressed=true]{background:#eeeafc;color:#211539;border-color:transparent;font-weight:660}.demo{border:1px solid var(--bd);border-radius:15px;background:#1a1d23;overflow:hidden}.toolbar{padding:15px 18px;gap:10px}.seq{gap:8px}.seq button{line-height:1.1;padding:9px 12px;font-size:14px}.seq button.primary{min-width:114px}.toolbar strong{font-size:16px;font-weight:610}.side{font:13px var(--mono);padding:1px 0;color:var(--lo)}.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:0 14px}.card{border:1px solid var(--bd);background:#11141a;overflow:hidden;border-radius:11px;min-width:0}.cap{padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:7px}.cap .badge{background:#312c44;border-radius:4px;font:600 13px var(--mono);padding:3px 6px;color:var(--purple);margin-right:6px}#b .badge{color:#a3e9fc;background:#19313e}.cap b{font-size:13px;font-weight:520}.cap .outcome{padding:3px 9px;border-radius:20px;background:#392724;color:var(--red);font-size:12px;font-weight:620;white-space:nowrap}.cap .ok{background:#183328;color:var(--green)}.instruction{font:550 clamp(14px,1.27vw,20px)/1.45 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;padding:0 15px 14px;overflow-wrap:anywhere;color:var(--fg)}.view{position:relative;aspect-ratio:1366/768;background:#333d4c;isolation:isolate;overflow:hidden;touch-action:manipulation}.view img,.view svg{position:absolute;display:block;width:100%;height:100%;inset:0;pointer-events:none}.view svg{z-index:1}.view:hover{cursor:crosshair}.view .mark{fill:none;stroke:#7248e3;stroke-width:4;stroke-dasharray:10 7}.playlegend{font-size:12px;padding:12px 18px 14px}.playlegend span{color:var(--lo)}#you{color:var(--purple);font-weight:570}.map{padding-top:22px}.map .row p{font-size:12px}.meta{display:flex;flex-wrap:wrap;gap:15px;margin:11px 0 13px}.meta b{font-weight:560;font-size:14px}.meta .hi{color:var(--green)}.meta .bad{color:var(--red)}.maprow{display:grid;grid-template-columns:minmax(128px,1.3fr) repeat(12,minmax(0,1fr));gap:6px;margin:6px 0;align-items:stretch}.maprow>span{font:13px/1.3 var(--mono);color:#d4d6e0;align-self:center}.spot{padding:5px 0;border-radius:6px;font:600 15px var(--mono);min-height:36px;text-align:center;background:#2a3237;color:#d0d9de;border-color:transparent}.spot[data-value=win]{background:#244535;color:var(--green)}.spot[data-value=loss]{background:#482f2a;color:var(--red)}.spot[data-value=none]{background:#23242c;color:#a099b0}.spot[aria-pressed=true]{border:2px solid white}.spot:hover{background:#51436e;color:white}.tiny{font-size:12px}.note,.more{margin-top:24px;padding:19px 20px;border-radius:10px;background:#1b1f26;border:1px solid var(--bd)}.note{display:grid;grid-template-columns:1fr 1fr;gap:28px}.note p,.more p{margin-top:8px;font-size:14px;line-height:1.7}.note h3{font-size:17px;letter-spacing:-.02em}.more{margin-top:16px}summary{cursor:pointer;font-weight:640}.more .row{margin-top:14px}.more select{font-size:14px;margin-top:5px;display:block}.more label{font-size:12px;color:var(--lo)}.more a{margin-right:12px}.input {max-width:88%}footer{border-top:1px solid var(--bd);padding:22px 0 41px;margin-top:28px;font:12px/1.6 var(--mono);color:var(--lo)}footer a{margin-left:12px}
+@media(max-width:1030px){.banner{gap:14px;margin-top:24px}.totals{gap:16px}.totals b{font-size:34px}.totals div+div{padding-left:17px}.maprow{grid-template-columns:118px repeat(12,minmax(0,1fr));gap:4px}.cap{padding:10px}.duo{gap:9px;padding:0 10px}.instruction{padding:0 10px 10px}.toolbar{padding:12px}.playlegend{padding:10px 12px}.tag{font-size:10px}.cap b{font-size:12px}}
+@media(max-width:760px){.brand{font-size:19px}.brand svg{width:26px;height:26px}.brand .tag{display:none}header{padding:13px 0}.row{gap:7px}header button,.presets button,button,select{font-size:12px;min-height:35px;padding:7px 10px}.presets{gap:6px}.banner{gap:14px;margin:19px 0 14px}.banner>div:first-child{min-width:100%}.banner p{font-size:13px}.totals{gap:23px}.totals div{min-width:98px}.totals b{font-size:32px}.totals div+div{padding-left:23px}.duo,.note{grid-template-columns:1fr}.note,.more{padding:15px}.note{gap:18px}.cap{padding-bottom:6px}.cap b{font-size:13px}.toolbar{gap:9px}.toolbar strong{font-size:15px}.instruction{font-size:15px}.maprow{grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}.maprow>span{grid-column:1/-1;margin-top:5px}.spot{font-size:13px;min-height:32px}.side{font-size:12px}.seq button{font-size:13px}.meta{gap:7px}.meta b{font-size:12px}.more .row{display:grid;grid-template-columns:1fr}.more label{max-width:100%;min-width:0}.note p,.more p{font-size:13px}footer a{margin:0 10px 0 0}}
+@media(max-width:390px){.row{gap:5px}.presets button,header button{font-size:11px;padding:6px 7px}.brand{gap:5px}.maprow{gap:2px}.cap .outcome{padding:3px 6px;font-size:11px}.duo{padding:0 7px}.seq button{padding:6px 9px}.toolbar .seq{gap:6px}.toolbar .seq button.primary{min-width:85px}.note h3{font-size:16px}h1{font-size:26px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#c5b3ff"/><path d="M7 5l13 10-7 1-3 7z" fill="#1a1630"/><path d="M25 27l-12-9 7-2 3-7z" fill="#554090"/></svg>TwinClick <span class="tag">/   INTERFACE STUDIES</span></div><div class="row"><button id="methods" data-zh="怎么看" data-en="Method"></button><button id="language">English</button></div></header>
+<main>
+<div class="banner"><div><span class="tag case">DEXTER-1 0.8B   /   VIRTUAL POINTER   ·   DEC 2026</span>
+<h1 data-zh="同一个按钮，换个叫法" data-en="Same button. Different words."></h1>
+<p id="description"></p></div><div class="totals"><div><b id="rate1"></b><span id="d1"></span></div><div><b id="rate2"></b><span id="d2"></span></div></div></div>
+<div class="presets" id="presets"></div>
+<section class="demo"><div class="row apart toolbar"><div class="row"><strong id="where"></strong><span class="side" id="idx"></span></div>
+<div class="seq">
+<button id="prev" aria-label="Previous / 上一个">←</button>
+<button id="play" class="primary" data-zh="▶  回放轨迹" data-en="▶  Replay"></button>
+<button id="next" aria-label="Next / 下一个">→</button>
+<button id="diff" data-zh="找不同" data-en="Next contrast"></button>
+</div></div>
+<div class="duo"><div class="card" id="a"></div><div class="card" id="b"></div></div>
+<div class="row apart playlegend"><span data-zh="紫色虚线是目标框。轨迹仅供回放，屏幕按钮不会执行任何操作。" data-en="Purple dashes mark the target. Frames are inert. Playback speed is illustrative."></span><span id="you" aria-live="polite"></span></div></section>
+<section class="map"><div class="row apart"><h2 data-zh="48 组逐一看" data-en="Every pair, side by side"></h2><p data-zh="每个格子对应同一位置，点开看完整结果" data-en="Each cell is a shared location. Select to inspect."></p></div>
+<div id="meta" class="meta"></div><div id="grid"></div><p id="proof" class="tiny"></p></section>
+<div class="note"><div><h3 data-zh="这组比较能说明什么" data-en="Reading this comparison"></h3><p id="read"></p></div><div><h3 data-zh="哪些结论还太早" data-en="What this cannot establish"></h3><p data-zh="样本是我们制作的简单界面，控件边界清晰。测的是首次模拟按下能否命中，没测整项任务、真人速度、实际软件稳定性或其他模型。画面语言、字形和字宽可能一起变。" data-en="Custom screens with distinct controls. We measure the first simulated press. This cannot estimate end-to-end task success, human speed, real software reliability or other models. Language, glyph shape and text width can change together."></p></div></div>
+<details class="more" id="how"><summary data-zh="全部条件与方法" data-en="All conditions and method"></summary>
+<div class="row" id="controls"></div>
+<p data-zh="12 张原创布局，32 张固定画面，672 条指令。每个条件用 4 张布局，每张 12 个目标，全部入表。相同位置的多次尝试互相关联。目标框只在评分和回放时出现，模型看不到。" data-en="12 original layouts, 32 fixed screenshots, 672 trials. Each condition tests 12 targets in each of four layouts. Attempts at the same location are related. The model never saw the target rectangle."></p>
+<p data-zh="每条从空白历史和屏幕中心开始。模型只接收固定的 1366 × 768 画面与虚拟鼠标状态，最多八轮。用第一次建议按下左键的位置与原始按钮矩形比对。未按下也记为未命中。播放展示的位置来自本机推理，时间经过压缩。" data-en="Each run starts fresh at the center. A 1366 × 768 static image and a virtual cursor history are used for up to eight chunks. We score the first proposed left press against the original button rectangle. No press is a miss. Paths came from local inference. Timing is illustrative."></p>
+<p data-zh="第一轮交叉更换界面与指令语言。第二轮换四种界面，测试字号、双语标签与提示。第三轮在第二轮画面上发现引用方式的差异。最后另做四个布局，只运行预先写下的三种条件。全部在离线沙盒中推理，无系统输入。" data-en="Phase one crossed screen and instruction language. Phase two tested UI changes on four new layouts. A post-hoc probe on the same screens identified a wording effect. The final check used four more layouts and three fixed conditions. Inference on static fixtures, no system input."></p>
+<p><a href="https://huggingface.co/SteelmanLabs/Dexter-1-0.8B" target="_blank" rel="noreferrer">Model ↗</a><a href="https://github.com/Steelman-Labs/dexter/tree/959f53a545d23359ad28ee374ba9b7fcd1718692" target="_blank" rel="noreferrer">MLX runner ↗</a><a href="https://steelmanlabs.com/blog/dexter-1-08b" target="_blank" rel="noreferrer">Release ↗</a></p>
+</details>
+</main><footer><span data-zh="独立实测 · 离线回放 · 无站内追踪" data-en="Independent test · offline replay · no in-page analytics"></span><span>TW / 01 · 2026</span></footer>
+<script>
+"use strict";
+const DATA=%%DATA%%;
+const $=id=>document.getElementById(id),set=(id,str)=>$(id).textContent=str;
+let en=location.hash.startsWith("#en")||(!location.hash&&!navigator.language.toLowerCase().startsWith("zh"));
+const tr=(z,e)=>en?e:z;
+const CONDITION={
+ 'new-zh':['中文单行','Chinese only'],'new-dual':['双语 · 引用中文','Bilingual · name Chinese'],'new-subtitle':['双语 · 引用英文','Bilingual · name English'],
+ "zh-en":["中文界面 · 英文句式","Chinese UI · EN cue"],"zh-zh":["中文界面 · 中文句式","Chinese UI · ZH cue"],
+ "en-zh":["英文界面 · 中文句式","English UI · ZH cue"],"en-en":["英文界面 · 英文句式","English UI · EN cue"],
+ zh:["标准中文","Chinese only"],dual:["双语 · 引用中文","Bilingual · name Chinese"],hint:["附英文提示","Add English gloss"],large:["中文大号字","Larger type"],en:["全英文界面","English interface"],
+ subtitle:["双语 · 引用英文","Bilingual · name English"],translate:["中文屏 · 引用英文","Chinese UI · name English"]};
+const CARD={folders:["项目文件","Project files"],supply:["库存管理","Inventory"],studio:["声音工作室","Studio"],events:["周末活动","Listings"],office:["工作日历","Calendar"],course:["课程中心","Courses"],shipping:["发货工作台","Shipping"],journey:["周边旅行","Day trips"],desk:["服务台","Support"],music:["唱片馆","Records"],photo:["光影档案","Photo desk"],books:["纸上书店","Bookshop"]};
+const PRE=[
+ ['new-dual','new-subtitle','新界面复测','New layouts'],
+ ['dual','subtitle','同屏换词','Same screen'],
+ ['zh-zh','en-zh','切换界面','Switch UI'],
+ ['zh-en','zh-zh','切换句式','Switch cue'],
+ ['zh','dual','加英文小字','Add subtitle'],
+ ['zh','large','放大中文','Larger text'],
+ ['zh','hint','补充提示','Add a hint'],
+ ['zh','translate','只翻译指令','Translate only']];
+const names=k=>tr(...CONDITION[k]);
+const groups=[['new-zh','new-dual','new-subtitle'],['zh','large','dual','hint','en','subtitle','translate'],['en-en','en-zh','zh-en','zh-zh']];
+const ng=k=>groups.findIndex(g=>g.includes(k));
+const textStatus={hit:['命中','Hit'],impossible:['模型判定无法完成','Marked impossible'],other_button:['点到其他按钮','Wrong button'],empty:['点到空白','Outside'],limit:['用完步数','Step limit'],other:['其他动作','Other action'],finished:['未点击即结束','Ended without press']};
+const kk=k=>Object.keys(DATA.cases[k]).sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+let A=PRE[0][0],B=PRE[0][1],which=0,keys=kk(A),tick=0;
+const C=(condition,index)=>DATA.cases[condition][keys[index]],success=c=>c[3]==="hit";
+function category(i){return (success(C(A,i))?2:0)+(success(C(B,i))?1:0)}
+function label(i){const c=C(A,i);return tr(...CARD[DATA.screens[c[0]].group])+" / "+String(c[1]+1).padStart(2,"0")}
+function html(tag,text="",cls=""){const el=document.createElement(tag);el.textContent=text;el.className=cls;return el}
+function svg(kind,props){const s=document.createElementNS("http://www.w3.org/2000/svg",kind);for(const [k,v] of Object.entries(props))s.setAttribute(k,v);return s}
+function makeView(box,id,left){
+ const raw=C(id,which),screen=DATA.screens[raw[0]],target=screen.targets[raw[1]],good=success(raw);
+ const [x,y,w,h]=target.rect;
+ const band=html("div","","cap"),name=html("b");name.append(html("span",left?"A":"B","badge"),names(id));
+ band.append(name,html("span",tr(...textStatus[raw[3]]),"outcome"+(good?" ok":"")));
+ const prompt=html("div",raw[2],"instruction");
+ const area=html("div","","view"),img=html("img");
+ img.alt=tr("合成页面 · ","Fixture · ")+screen.title;img.draggable=false;img.src="data:image/jpeg;base64,"+screen.jpeg;
+ const overlay=svg("svg",{viewBox:"0 0 1366 768","aria-hidden":"true"});
+ const route=raw[4],points=[[683,384],...route],pr=good?"#0c7653":"#dd4525";
+ const path=svg("polyline",{stroke:pr,"stroke-width":5,fill:"none","stroke-linecap":"round","stroke-linejoin":"round"});
+ const halo=svg("polyline",{stroke:"#fff","stroke-width":9,fill:"none","stroke-linecap":"round","stroke-linejoin":"round",opacity:".92"});
+ const cursor=svg("g",{}),ended=["hit","other_button","empty"].includes(raw[3]);
+ const arrow=svg("path",{d:"M 0,0 L 6,35 L 13,25 L 20,39 L 27,36 L 20,22 L 34,22 Z",fill:pr,stroke:"white","stroke-width":3});
+ cursor.append(svg("circle",{r:ended?16:10,stroke:"white","stroke-width":4,fill:pr}),arrow);
+ overlay.append(svg("rect",{x:x-5,y:y-5,width:w+10,height:h+10,rx:8,fill:"none",stroke:"#fff","stroke-width":6,opacity:".85"}),svg("rect",{x:x-5,y:y-5,width:w+10,height:h+10,rx:8,class:"mark"}),halo,path,cursor);
+ area.append(img,overlay);
+ const paint=f=>{
+  const count=Math.min(points.length,1+Math.floor(f*(points.length-1)));
+  const visible=points.slice(0,count),coord=visible.at(-1);const d=visible.map(v=>v.join(",")).join(" ");
+  path.setAttribute("points",d);halo.setAttribute("points",d);
+  cursor.setAttribute("transform","translate("+coord.join(" ")+")");
+ };
+ area.onclick=e=>{
+   const bounds=area.getBoundingClientRect(),u=(e.clientX-bounds.left)/bounds.width*1366,v=(e.clientY-bounds.top)/bounds.height*768;
+   const ok=u>=x&&u<x+w&&v>=y&&v<y+h;
+   set("you",ok?tr("命中了目标框","You hit the target"):tr("没有点进目标框，再试一次","Outside the target. Try again."));
+ };
+ box.replaceChildren(band,prompt,area);
+ return paint;
+}
+let frames=[];
+function replay(){
+ cancelAnimationFrame(tick);
+ const start=performance.now(),time=Math.max(5,C(A,which)[4].length,C(B,which)[4].length)*95;
+ const show=now=>{
+  const elapsed=Math.max(now-start,0);
+  frames.forEach((fn,j)=>fn(Math.min(1,elapsed/(Math.max(5,C(j?B:A,which)[4].length)*95))));
+  if(elapsed<time)tick=requestAnimationFrame(show);
+ };
+ show(start);
+}
+function choose(i,animate=true){
+ which=(i+keys.length)%keys.length;cancelAnimationFrame(tick);
+ set("where",label(which));set("idx",String(which+1).padStart(2,"0")+" / 48");
+ set("you",tr("可在画面上试点","Try a click on the image"));
+ frames=[makeView($("a"),A,true),makeView($("b"),B,false)];frames.forEach(f=>f(1));
+ $("grid").querySelectorAll("button").forEach((b,k)=>b.setAttribute("aria-pressed",k===which));
+ if(animate&&!matchMedia("(prefers-reduced-motion: reduce)").matches)replay();
+}
+function anyDiff(){
+ const k=keys.findIndex((_,i)=>category(i)===1||category(i)===2);
+ return Math.max(0,k);
+}
+function contrast(){
+ for(let j=1;j<=keys.length;j++){const i=(which+j)%keys.length;if([1,2].includes(category(i))){choose(i);return}}
+ choose(which+1);
+}
+function pair(a,b){
+ A=a;B=b;keys=kk(A);which=anyDiff();render();
+}
+function select(label,items,current,fn){
+ const line=html("label",label),pick=html("select");
+ items.forEach(([k,title])=>{const opt=html("option",title);opt.value=k;pick.append(opt)});
+ pick.value=current;pick.onchange=()=>fn(pick.value);line.append(pick);return line;
+}
+function render(){
+ document.documentElement.lang=en?"en":"zh-CN";
+ document.title=tr("TwinClick · 同一个按钮，换个叫法","TwinClick · Same button. Different words.");
+ set("language",tr("English","中文"));
+ document.querySelectorAll("[data-zh]").forEach(el=>el.textContent=tr(el.dataset.zh,el.dataset.en));
+ $("presets").replaceChildren();
+ for(const [a,b,z,e] of PRE){
+  const p=html("button",tr(z,e));p.setAttribute("aria-pressed",a===A&&b===B);p.onclick=()=>pair(a,b);$("presets").append(p);
+ }
+ const tally=[0,0,0,0];$("grid").replaceChildren();
+ let wrapper=null;
+ for(let i=0;i<48;i++){
+  if(i%12===0){wrapper=html("div","","maprow");wrapper.append(html("span",tr(...CARD[DATA.screens[C(A,i)[0]].group])));$("grid").append(wrapper)}
+  const kind=category(i),s=html("button",["×","+","−","="][kind],"spot");tally[kind]++;
+  const title=label(i)+" · "+C(A,i)[2]+" / "+C(B,i)[2];s.title=title;s.setAttribute("aria-label",title);
+  s.dataset.value=["none","win","loss","both"][kind];s.onclick=()=>choose(i);wrapper.append(s);
+ }
+ $("meta").replaceChildren();
+ const values=[["= ",tr("都命中","Both hit"),3,""],["+ ",tr("仅 B 命中","B only"),1,"hi"],["− ",tr("仅 A 命中","A only"),2,"bad"],["× ",tr("都未中","Both miss"),0,""]];
+ for(const [ch,t,k,c] of values)$("meta").append(html("b",ch+t+"  "+tally[k],c));
+ $("diff").hidden=tally[1]+tally[2]===0;
+ const count=(id,val)=>$(id).replaceChildren(String(val),html("small"," /48"));
+ count("rate1",tally[3]+tally[2]);count("rate2",tally[3]+tally[1]);
+ set("d1","A   "+names(A));set("d2","B   "+names(B));
+ const g=ng(A),same=keys.every((_,i)=>C(A,i)[0]===C(B,i)[0]);
+ const views=groups[g].map(k=>[k,names(k)]);
+ $("controls").replaceChildren(select(tr("样本","Sample"),[['0',tr('新界面复测','Held-out layouts')],['1',tr('改界面和用词','UI and wording')],['2',tr('初次语言测试','Language comparison')]],String(g),v=>{const r=PRE[Number(v)];pair(r[0],r[1]);$("how").open=true}),select("A",views.filter(([k])=>k!==B),A,k=>pair(k,B)),select("B",views.filter(([k])=>k!==A),B,k=>pair(A,k)));
+ const insight={
+ "new-dual|new-subtitle":tr("新做的四张界面都显示了同一方向。画面上的中英文同时存在，中文指令只替换引号里的文字。引用可见英文名，16 个位置从未命中变命中，3 个相反。","On all four fresh layouts, naming the English text improved the hit count. Both lines remain onscreen. Only the quoted label changes. Sixteen misses became hits and three hits became misses."),
+ "dual|subtitle":tr("这个现象是在已经看过结果的界面上发现的，换词后多命中 15 个位置。另做四种界面后，优势仍为 13 个位置。两组数据分开展示。","This is the discovery set. Naming the English subtitle added 15 net hits here. We then tested four new layouts and saw 13 net hits there. The two sets are kept separate."),
+ "zh-zh|en-zh":tr("同样的中文句式，分别引用屏幕上实际显示的中文或英文。语言切换同时改变了屏幕字形和指令中被引用的文字。","The cue frame stays Chinese. The screen language and the quoted label change together. This combines a visual and a wording difference."),
+ "zh-en|zh-zh":tr("只换外层指令语言，目标名称仍是画面上的中文原文。仅有两个位置的命中结果改变，不能把全部差距归因于提问语言。","Only the cue framing changes. The visible Chinese label stays in the instruction. Outcomes changed at just two positions."),
+ "zh|dual":tr("多放一行英文，仍按中文名称查找，净少命中一次。面对同一界面，还要看代理实际用哪个词寻找按钮。","Adding a subtitle alone cost one net hit here. Which text is referenced also matters on these examples."),
+ "zh|large":tr("字号从 17 增到 23 像素。三个原先失败的位置成功了，一个原先成功的位置失败。样本不足以推导通用字号。","Font size changed from 17 to 23 px. Three positions improved and one regressed. The sample cannot prescribe a universal size."),
+ "zh|hint":tr("中文屏幕不变，中文指令补英文译文。三个位置变好，三个变差。相同总分也可能掩盖变化。","An English gloss in the cue produced three new hits and three new misses. Equal totals can hide changes."),
+ "zh|translate":tr("屏幕上只有中文。引用屏幕上不存在的英文名会引入翻译任务。这是反向检查，不能简单得出用英语下令更好的结论。","There is no English label on the screen. Quoting it introduces a translation task. This countercheck does not support a blanket switch to English.")};
+ const desc=insight[A+"|"+B]||tr("这是自选对比，可能同时换了多个条件。观察逐个位置的增减，并核对两个画面和实际提示词。","A custom pairing may vary multiple factors. Compare each position and inspect the exact cue and image.");
+ set("read",desc);
+ set("description",tr("同一款小模型，"+(same?"画面完全相同":"按钮位置固定")+"。比较首次模拟点击，不让模型操作真实电脑。可逐个回放命中与失误。","One small model. "+(same?"Pixel-identical screens.":"The same target positions.")+" Compare first simulated presses without desktop control. Inspect every hit and miss."));
+ set("proof",[tr("新界面复测 · 未用于发现该现象","Held-out layouts · excluded from discovery"),tr("探索样本 · 调整界面与指令","Exploratory layouts · presentation and wording"),tr("初次测试 · 交叉变换语言","Initial screens · 2 × 2 test")][g]+tr("  /  每个条件 48 次，四个布局。","  /  48 attempts per condition across four layouts."));
+ choose(which,false);
+}
+$("prev").onclick=()=>choose(which-1);$("next").onclick=()=>choose(which+1);
+$("diff").onclick=contrast;$("play").onclick=replay;
+$("language").onclick=()=>{en=!en;render()};
+$("methods").onclick=()=>{$("how").open=true;$("how").scrollIntoView({block:"start"})};
+document.addEventListener("keydown",e=>{
+ if(e.target.closest("select,input,textarea")||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==="ArrowLeft")choose(which-1);
+ if(e.key==="ArrowRight")choose(which+1);
+});
+which=anyDiff();render();
+</script></body></html>

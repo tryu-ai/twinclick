@@ -1,0 +1,8 @@
+TwinClick
+Independent project, 2026. AI assistance used to design the synthetic layouts, build the runner and replay, and analyze results. No endorsement by model creators.
+Code, layout fixtures and trace summaries released under Apache License 2.0. The replay uses locally generated screenshots of these fixtures and derived measurements only.
+
+Evaluation model by Steelman Labs. Dexter-1 0.8B.
+https://huggingface.co/SteelmanLabs/Dexter-1-0.8B
+https://github.com/Steelman-Labs/dexter
+Reference runner and weights separately available from the creators. Neither is redistributed in this project.

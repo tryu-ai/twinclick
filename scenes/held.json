@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "desk-zh",
+    "group": "desk",
+    "ui": "zh",
+    "title": "服务台",
+    "targets": [
+      {
+        "label": "收件箱",
+        "english": "Inbox",
+        "rect": [
+          18,
+          127,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "全部工单",
+        "english": "All tickets",
+        "rect": [
+          18,
+          210,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "待分配",
+        "english": "Unassigned",
+        "rect": [
+          18,
+          293,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "待回复",
+        "english": "Waiting",
+        "rect": [
+          18,
+          376,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "处理中",
+        "english": "In progress",
+        "rect": [
+          18,
+          459,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "已解决",
+        "english": "Resolved",
+        "rect": [
+          18,
+          542,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "标记已读",
+        "english": "Mark read",
+        "rect": [
+          280,
+          459,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "分配给我",
+        "english": "Assign to me",
+        "rect": [
+          500,
+          459,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "添加标签",
+        "english": "Add tag",
+        "rect": [
+          720,
+          459,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "内部备注",
+        "english": "Private note",
+        "rect": [
+          280,
+          554,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "转交同事",
+        "english": "Transfer",
+        "rect": [
+          500,
+          554,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "查看详情",
+        "english": "View details",
+        "rect": [
+          720,
+          554,
+          187,
+          59
+        ]
+      }
+    ],
+    "sha256": "74642ca684f9b5fd86bd050e1f9dbe7e73fd03798cda78be0e654c210eb4b26d"
+  },
+  {
+    "id": "desk-dual",
+    "group": "desk",
+    "ui": "dual",
+    "title": "服务台",
+    "targets": [
+      {
+        "label": "收件箱",
+        "english": "Inbox",
+        "rect": [
+          18,
+          127,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "全部工单",
+        "english": "All tickets",
+        "rect": [
+          18,
+          210,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "待分配",
+        "english": "Unassigned",
+        "rect": [
+          18,
+          293,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "待回复",
+        "english": "Waiting",
+        "rect": [
+          18,
+          376,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "处理中",
+        "english": "In progress",
+        "rect": [
+          18,
+          459,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "已解决",
+        "english": "Resolved",
+        "rect": [
+          18,
+          542,
+          195,
+          58
+        ]
+      },
+      {
+        "label": "标记已读",
+        "english": "Mark read",
+        "rect": [
+          280,
+          459,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "分配给我",
+        "english": "Assign to me",
+        "rect": [
+          500,
+          459,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "添加标签",
+        "english": "Add tag",
+        "rect": [
+          720,
+          459,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "内部备注",
+        "english": "Private note",
+        "rect": [
+          280,
+          554,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "转交同事",
+        "english": "Transfer",
+        "rect": [
+          500,
+          554,
+          187,
+          59
+        ]
+      },
+      {
+        "label": "查看详情",
+        "english": "View details",
+        "rect": [
+          720,
+          554,
+          187,
+          59
+        ]
+      }
+    ],
+    "sha256": "1da6a8498838dcfe7288f5699be424ca6e129216245c6f97243b599336bbd373"
+  },
+  {
+    "id": "photo-zh",
+    "group": "photo",
+    "ui": "zh",
+    "title": "光影档案",
+    "targets": [
+      {
+        "label": "相册",
+        "english": "Albums",
+        "rect": [
+          44,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "人物",
+        "english": "People",
+        "rect": [
+          255,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "地点",
+        "english": "Places",
+        "rect": [
+          466,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "最近浏览",
+        "english": "Recents",
+        "rect": [
+          677,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "收藏",
+        "english": "Favorites",
+        "rect": [
+          888,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "回收站",
+        "english": "Trash",
+        "rect": [
+          1099,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "向左旋转",
+        "english": "Rotate left",
+        "rect": [
+          1063,
+          188,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "向右旋转",
+        "english": "Rotate right",
+        "rect": [
+          1063,
+          273,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "裁切",
+        "english": "Crop",
+        "rect": [
+          1063,
+          358,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "调整亮度",
+        "english": "Brightness",
+        "rect": [
+          1063,
+          443,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "对比原图",
+        "english": "Compare",
+        "rect": [
+          1063,
+          528,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "放映",
+        "english": "Slide show",
+        "rect": [
+          1063,
+          613,
+          232,
+          63
+        ]
+      }
+    ],
+    "sha256": "17d7cda6e950cd7873bcbcaa69c2b8462383135017a6940021320228c7b783d2"
+  },
+  {
+    "id": "photo-dual",
+    "group": "photo",
+    "ui": "dual",
+    "title": "光影档案",
+    "targets": [
+      {
+        "label": "相册",
+        "english": "Albums",
+        "rect": [
+          44,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "人物",
+        "english": "People",
+        "rect": [
+          255,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "地点",
+        "english": "Places",
+        "rect": [
+          466,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "最近浏览",
+        "english": "Recents",
+        "rect": [
+          677,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "收藏",
+        "english": "Favorites",
+        "rect": [
+          888,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "回收站",
+        "english": "Trash",
+        "rect": [
+          1099,
+          85,
+          188,
+          55
+        ]
+      },
+      {
+        "label": "向左旋转",
+        "english": "Rotate left",
+        "rect": [
+          1063,
+          188,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "向右旋转",
+        "english": "Rotate right",
+        "rect": [
+          1063,
+          273,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "裁切",
+        "english": "Crop",
+        "rect": [
+          1063,
+          358,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "调整亮度",
+        "english": "Brightness",
+        "rect": [
+          1063,
+          443,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "对比原图",
+        "english": "Compare",
+        "rect": [
+          1063,
+          528,
+          232,
+          63
+        ]
+      },
+      {
+        "label": "放映",
+        "english": "Slide show",
+        "rect": [
+          1063,
+          613,
+          232,
+          63
+        ]
+      }
+    ],
+    "sha256": "2ac355344bd4d3d65fcb6ee81a1db12fa18d8e4ac2488c0b11b8128f7372e788"
+  },
+  {
+    "id": "music-zh",
+    "group": "music",
+    "ui": "zh",
+    "title": "唱片馆",
+    "targets": [
+      {
+        "label": "唱片",
+        "english": "Records",
+        "rect": [
+          40,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "艺人",
+        "english": "Artists",
+        "rect": [
+          258,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "排行榜",
+        "english": "Charts",
+        "rect": [
+          476,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "曲风",
+        "english": "Genres",
+        "rect": [
+          694,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "播放列表",
+        "english": "Playlists",
+        "rect": [
+          912,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "最近收听",
+        "english": "History",
+        "rect": [
+          1130,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "下载单曲",
+        "english": "Download",
+        "rect": [
+          442,
+          296,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "收藏专辑",
+        "english": "Save album",
+        "rect": [
+          724,
+          296,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "分享曲目",
+        "english": "Share song",
+        "rect": [
+          1006,
+          296,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "查看歌词",
+        "english": "Lyrics",
+        "rect": [
+          442,
+          427,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "相似歌曲",
+        "english": "Similar songs",
+        "rect": [
+          724,
+          427,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "演出日历",
+        "english": "Concerts",
+        "rect": [
+          1006,
+          427,
+          254,
+          76
+        ]
+      }
+    ],
+    "sha256": "0fc5ee6a0430b20cac986b55e87dfad1c20faca6a92413216c1a590baf07d87f"
+  },
+  {
+    "id": "music-dual",
+    "group": "music",
+    "ui": "dual",
+    "title": "唱片馆",
+    "targets": [
+      {
+        "label": "唱片",
+        "english": "Records",
+        "rect": [
+          40,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "艺人",
+        "english": "Artists",
+        "rect": [
+          258,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "排行榜",
+        "english": "Charts",
+        "rect": [
+          476,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "曲风",
+        "english": "Genres",
+        "rect": [
+          694,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "播放列表",
+        "english": "Playlists",
+        "rect": [
+          912,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "最近收听",
+        "english": "History",
+        "rect": [
+          1130,
+          75,
+          195,
+          49
+        ]
+      },
+      {
+        "label": "下载单曲",
+        "english": "Download",
+        "rect": [
+          442,
+          296,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "收藏专辑",
+        "english": "Save album",
+        "rect": [
+          724,
+          296,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "分享曲目",
+        "english": "Share song",
+        "rect": [
+          1006,
+          296,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "查看歌词",
+        "english": "Lyrics",
+        "rect": [
+          442,
+          427,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "相似歌曲",
+        "english": "Similar songs",
+        "rect": [
+          724,
+          427,
+          254,
+          76
+        ]
+      },
+      {
+        "label": "演出日历",
+        "english": "Concerts",
+        "rect": [
+          1006,
+          427,
+          254,
+          76
+        ]
+      }
+    ],
+    "sha256": "98ba34d08dde7a1dcb7094577df6d04cabf5010feba155d56d05b68de31307df"
+  },
+  {
+    "id": "books-zh",
+    "group": "books",
+    "ui": "zh",
+    "title": "纸上书店",
+    "targets": [
+      {
+        "label": "新书上架",
+        "english": "New titles",
+        "rect": [
+          435,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "畅销排行",
+        "english": "Best sellers",
+        "rect": [
+          656,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "读者推荐",
+        "english": "Staff picks",
+        "rect": [
+          877,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "独立出版",
+        "english": "Indie press",
+        "rect": [
+          1098,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "小说",
+        "english": "Fiction",
+        "rect": [
+          62,
+          238,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "散文",
+        "english": "Essays",
+        "rect": [
+          62,
+          314,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "诗歌",
+        "english": "Poetry",
+        "rect": [
+          62,
+          390,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "传记",
+        "english": "Biography",
+        "rect": [
+          62,
+          466,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "按评分",
+        "english": "Top rated",
+        "rect": [
+          348,
+          645,
+          219,
+          62
+        ]
+      },
+      {
+        "label": "按销量",
+        "english": "Most sold",
+        "rect": [
+          590,
+          645,
+          219,
+          62
+        ]
+      },
+      {
+        "label": "查看样章",
+        "english": "Sample",
+        "rect": [
+          832,
+          645,
+          219,
+          62
+        ]
+      },
+      {
+        "label": "加入书架",
+        "english": "Bookshelf",
+        "rect": [
+          1074,
+          645,
+          219,
+          62
+        ]
+      }
+    ],
+    "sha256": "b30499368e773d214d79ed37f31283487fc33b15a7604942e94c2443214013d9"
+  },
+  {
+    "id": "books-dual",
+    "group": "books",
+    "ui": "dual",
+    "title": "纸上书店",
+    "targets": [
+      {
+        "label": "新书上架",
+        "english": "New titles",
+        "rect": [
+          435,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "畅销排行",
+        "english": "Best sellers",
+        "rect": [
+          656,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "读者推荐",
+        "english": "Staff picks",
+        "rect": [
+          877,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "独立出版",
+        "english": "Indie press",
+        "rect": [
+          1098,
+          25,
+          205,
+          54
+        ]
+      },
+      {
+        "label": "小说",
+        "english": "Fiction",
+        "rect": [
+          62,
+          238,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "散文",
+        "english": "Essays",
+        "rect": [
+          62,
+          314,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "诗歌",
+        "english": "Poetry",
+        "rect": [
+          62,
+          390,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "传记",
+        "english": "Biography",
+        "rect": [
+          62,
+          466,
+          173,
+          55
+        ]
+      },
+      {
+        "label": "按评分",
+        "english": "Top rated",
+        "rect": [
+          348,
+          645,
+          219,
+          62
+        ]
+      },
+      {
+        "label": "按销量",
+        "english": "Most sold",
+        "rect": [
+          590,
+          645,
+          219,
+          62
+        ]
+      },
+      {
+        "label": "查看样章",
+        "english": "Sample",
+        "rect": [
+          832,
+          645,
+          219,
+          62
+        ]
+      },
+      {
+        "label": "加入书架",
+        "english": "Bookshelf",
+        "rect": [
+          1074,
+          645,
+          219,
+          62
+        ]
+      }
+    ],
+    "sha256": "e33cb6728f06e20ed8592f879ab4bc693a7c63c66ae565c2ba3c0dca14f76954"
+  }
+]

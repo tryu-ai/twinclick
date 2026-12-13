@@ -1,0 +1,303 @@
+{
+  "phases": {
+    "traces": {
+      "en-en": {
+        "observations": 48,
+        "counts": {
+          "hit": 48
+        },
+        "by_layout": {
+          "events": 12,
+          "folders": 12,
+          "studio": 12,
+          "supply": 12
+        },
+        "center_hits": 1
+      },
+      "en-zh": {
+        "observations": 48,
+        "counts": {
+          "hit": 48
+        },
+        "by_layout": {
+          "events": 12,
+          "folders": 12,
+          "studio": 12,
+          "supply": 12
+        },
+        "center_hits": 1
+      },
+      "zh-en": {
+        "observations": 48,
+        "counts": {
+          "hit": 33,
+          "impossible": 11,
+          "other_button": 4
+        },
+        "by_layout": {
+          "events": 5,
+          "folders": 7,
+          "studio": 11,
+          "supply": 10
+        },
+        "center_hits": 1
+      },
+      "zh-zh": {
+        "observations": 48,
+        "counts": {
+          "hit": 35,
+          "impossible": 8,
+          "other_button": 5
+        },
+        "by_layout": {
+          "events": 6,
+          "folders": 7,
+          "studio": 11,
+          "supply": 11
+        },
+        "center_hits": 1
+      }
+    },
+    "replication": {
+      "zh": {
+        "observations": 48,
+        "counts": {
+          "hit": 31,
+          "impossible": 15,
+          "other_button": 2
+        },
+        "by_layout": {
+          "course": 8,
+          "journey": 8,
+          "office": 6,
+          "shipping": 9
+        },
+        "center_hits": 0
+      },
+      "large": {
+        "observations": 48,
+        "counts": {
+          "hit": 33,
+          "impossible": 15
+        },
+        "by_layout": {
+          "course": 11,
+          "journey": 8,
+          "office": 5,
+          "shipping": 9
+        },
+        "center_hits": 0
+      },
+      "dual": {
+        "observations": 48,
+        "counts": {
+          "hit": 30,
+          "impossible": 17,
+          "other_button": 1
+        },
+        "by_layout": {
+          "course": 8,
+          "journey": 7,
+          "office": 7,
+          "shipping": 8
+        },
+        "center_hits": 0
+      },
+      "hint": {
+        "observations": 48,
+        "counts": {
+          "hit": 31,
+          "impossible": 16,
+          "other_button": 1
+        },
+        "by_layout": {
+          "course": 8,
+          "journey": 8,
+          "office": 8,
+          "shipping": 7
+        },
+        "center_hits": 0
+      },
+      "en": {
+        "observations": 48,
+        "counts": {
+          "hit": 48
+        },
+        "by_layout": {
+          "course": 12,
+          "journey": 12,
+          "office": 12,
+          "shipping": 12
+        },
+        "center_hits": 0
+      }
+    },
+    "probe": {
+      "subtitle": {
+        "observations": 48,
+        "counts": {
+          "hit": 45,
+          "impossible": 1,
+          "limit": 2
+        },
+        "by_layout": {
+          "course": 12,
+          "journey": 9,
+          "office": 12,
+          "shipping": 12
+        },
+        "center_hits": 0
+      },
+      "translate": {
+        "observations": 48,
+        "counts": {
+          "hit": 12,
+          "impossible": 33,
+          "limit": 2,
+          "other_button": 1
+        },
+        "by_layout": {
+          "course": 2,
+          "journey": 0,
+          "office": 4,
+          "shipping": 6
+        },
+        "center_hits": 0
+      }
+    },
+    "holdout": {
+      "new-zh": {
+        "observations": 48,
+        "counts": {
+          "finished": 1,
+          "hit": 32,
+          "impossible": 14,
+          "other_button": 1
+        },
+        "by_layout": {
+          "books": 5,
+          "desk": 9,
+          "music": 9,
+          "photo": 9
+        },
+        "center_hits": 0
+      },
+      "new-dual": {
+        "observations": 48,
+        "counts": {
+          "hit": 30,
+          "impossible": 15,
+          "other_button": 3
+        },
+        "by_layout": {
+          "books": 4,
+          "desk": 9,
+          "music": 7,
+          "photo": 10
+        },
+        "center_hits": 0
+      },
+      "new-subtitle": {
+        "observations": 48,
+        "counts": {
+          "hit": 43,
+          "impossible": 2,
+          "limit": 3
+        },
+        "by_layout": {
+          "books": 10,
+          "desk": 11,
+          "music": 11,
+          "photo": 11
+        },
+        "center_hits": 0
+      }
+    }
+  },
+  "paired": {
+    "new-subtitle vs new-dual": {
+      "won": 16,
+      "lost": 3,
+      "tied": 29,
+      "delta_pp": 27.08
+    },
+    "new-subtitle vs new-zh": {
+      "won": 14,
+      "lost": 3,
+      "tied": 31,
+      "delta_pp": 22.92
+    },
+    "new-dual vs new-zh": {
+      "won": 2,
+      "lost": 4,
+      "tied": 42,
+      "delta_pp": -4.17
+    },
+    "zh-en vs en-en": {
+      "won": 0,
+      "lost": 15,
+      "tied": 33,
+      "delta_pp": -31.25
+    },
+    "zh-zh vs en-zh": {
+      "won": 0,
+      "lost": 13,
+      "tied": 35,
+      "delta_pp": -27.08
+    },
+    "en-zh vs en-en": {
+      "won": 0,
+      "lost": 0,
+      "tied": 48,
+      "delta_pp": 0.0
+    },
+    "zh-zh vs zh-en": {
+      "won": 2,
+      "lost": 0,
+      "tied": 46,
+      "delta_pp": 4.17
+    },
+    "dual vs zh": {
+      "won": 4,
+      "lost": 5,
+      "tied": 39,
+      "delta_pp": -2.08
+    },
+    "large vs zh": {
+      "won": 3,
+      "lost": 1,
+      "tied": 44,
+      "delta_pp": 4.17
+    },
+    "hint vs zh": {
+      "won": 3,
+      "lost": 3,
+      "tied": 42,
+      "delta_pp": 0.0
+    },
+    "en vs zh": {
+      "won": 17,
+      "lost": 0,
+      "tied": 31,
+      "delta_pp": 35.42
+    },
+    "subtitle vs dual": {
+      "won": 16,
+      "lost": 1,
+      "tied": 31,
+      "delta_pp": 31.25
+    },
+    "translate vs zh": {
+      "won": 3,
+      "lost": 22,
+      "tied": 23,
+      "delta_pp": -39.58
+    },
+    "subtitle vs translate": {
+      "won": 33,
+      "lost": 0,
+      "tied": 15,
+      "delta_pp": 68.75
+    }
+  }
+}
