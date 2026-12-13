@@ -1,5 +1,7 @@
 # TwinClick · Same button, different words
 
+**[Replay the clicks ↗](https://tryu-ai.github.io/twinclick/#en)** · [中文体验](https://tryu-ai.github.io/twinclick/#zh)
+
 **An offline, bilingual replay of 672 first-press predictions by Dexter-1 0.8B.** No desktop access, native input, remote inference, signup or analytics in the replay. Change the wording or UI in a paired comparison and inspect every hit and miss.
 
 [中文说明](README.zh.md) · [Single-file viewer](index.html) · [Raw traces](results/) · [Reproduction](METHOD.md)
@@ -32,3 +34,7 @@ One [English-tagged checkpoint](https://huggingface.co/SteelmanLabs/Dexter-1-0.8
 Re-score with `python3 src/score.py` and rebuild with `python3 src/build.py`. Both use the standard library. [Run locally](METHOD.md) to test the same scenes or supply a compatible trace file. If reproducing with another model, keep the stimuli paired, include non-clicks, and report the first proposed press separately from end-to-end task success. Never attach screenshots containing personal or proprietary information.
 
 Independent work. No affiliation with or endorsement by Steelman Labs. All screens are invented for the test. No model weights or third-party implementation is bundled. [License](LICENSE) · [Notice](NOTICE).
+
+## Feedback
+
+Seen a different pattern? A useful report has one synthetic screen, the target and two exact prompts. Avoid private screenshots or account details. [Project issues](https://github.com/tryu-ai/twinclick/issues)
